@@ -12,6 +12,7 @@
 
 .pf-about .section-subtitle {
   color: rgba(241, 242, 240, 0.78);
+  max-width: none;
 }
 
 .pf-about .card {
@@ -22,7 +23,7 @@
 }
 
 .pf-about-card {
-  max-width: 780px;
+  width: 100%;
   border-radius: var(--radius-md, 10px);
 }
 
