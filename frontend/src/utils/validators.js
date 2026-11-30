@@ -36,7 +36,7 @@ export const parseStringList = (value) => {
   }
   if (typeof value === 'string') {
     return value
-      .split(/[\n,]/)
+      .split(/\r?\n/)
       .map((item) => item.trim())
       .filter(Boolean);
   }
