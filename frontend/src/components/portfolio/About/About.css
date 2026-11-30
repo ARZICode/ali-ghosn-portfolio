@@ -24,13 +24,15 @@
 
 .pf-about-card {
   width: 100%;
+  max-width: none;
   padding: 28px 32px;
   border-radius: var(--radius-md, 10px);
 }
 
-.pf-about-text {
+.pf-about .pf-about-card .pf-about-text {
+  display: block;
   width: 100%;
-  max-width: none;
+  max-width: 100%;
   margin: 0;
   font-size: 1rem;
   line-height: 1.75;
