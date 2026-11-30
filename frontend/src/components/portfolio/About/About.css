@@ -24,21 +24,48 @@
 
 .pf-about-card {
   width: 100%;
+  padding: 28px 32px;
   border-radius: var(--radius-md, 10px);
 }
 
-.pf-about-text {
+.pf-about-lead {
   font-size: 1rem;
   line-height: 1.72;
-  color: rgba(241, 242, 240, 0.86);
-  white-space: pre-line;
+  color: rgba(241, 242, 240, 0.9);
+  margin: 0;
+}
+
+.pf-about-label {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(241, 242, 240, 0.62);
+}
+
+.pf-about-highlights {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pf-about-highlights li {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: rgba(241, 242, 240, 0.84);
 }
 
 .pf-about-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 18px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(241, 242, 240, 0.12);
 }
 
 .pf-about .badge {
@@ -46,4 +73,10 @@
   border-color: rgba(241, 242, 240, 0.2);
   border-radius: var(--radius-xs, 6px);
   color: var(--palette-offwhite);
+}
+
+@media (max-width: 768px) {
+  .pf-about-card {
+    padding: 20px;
+  }
 }
