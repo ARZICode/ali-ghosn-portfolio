@@ -12,8 +12,6 @@ export const PROJECT_FIELDS = [
   { name: 'description_en', label: 'Full Description (EN)', type: 'textarea', rows: 4, fullWidth: true },
   { name: 'description_fr', label: 'Full Description (FR)', type: 'textarea', rows: 4, fullWidth: true },
   { name: 'methods_tools', label: 'Methods & Tools', type: 'array', rows: 2, fullWidth: true },
-  { name: 'image_url', label: 'Cover Image URL', type: 'url' },
-  { name: 'live_url', label: 'External / Paper URL', type: 'url' },
   { name: 'sort_order', label: 'Sort Order', type: 'number', defaultValue: 0 },
   { name: 'is_published', label: 'Published', type: 'checkbox', defaultValue: true },
 ];
