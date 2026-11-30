@@ -16,7 +16,7 @@ const normalizeArrayOutput = (text) => {
     return text.map((item) => String(item).trim()).filter(Boolean);
   }
   return String(text || '')
-    .split(/[\n,]/)
+    .split(/\r?\n/)
     .map((item) => item.trim())
     .filter(Boolean);
 };
@@ -199,7 +199,7 @@ export default function AdminForm({
                   className="admin-form-control"
                   placeholder={
                     field.placeholder ||
-                    (field.type === 'array' ? 'One item per line or comma-separated' : '')
+                    (field.type === 'array' ? 'One item per line' : '')
                   }
                   value={val ?? ''}
                   onChange={(e) => handleChange(field, e.target.value, false)}

@@ -10,6 +10,19 @@ const formatYearMonth = (dateStr) => {
   return d.toISOString().slice(0, 7);
 };
 
+const toListItems = (raw) => {
+  if (Array.isArray(raw)) {
+    return raw.map((item) => String(item).trim()).filter(Boolean);
+  }
+  if (typeof raw === 'string') {
+    return raw
+      .split(/\r?\n/)
+      .map((item) => item.trim())
+      .filter(Boolean);
+  }
+  return [];
+};
+
 export default function Experience({ items = [], loading = false, error = '' }) {
   const { lang, t, pick } = useLanguage();
 
@@ -32,10 +45,12 @@ export default function Experience({ items = [], loading = false, error = '' }) 
             const role = pick(exp, 'role');
             const company = pick(exp, 'company');
             const location = pick(exp, 'location');
-            const responsibilities =
-              exp[`responsibilities_${lang}`] || exp.responsibilities_en || [];
-            const achievements =
-              exp[`achievements_${lang}`] || exp.achievements_en || [];
+            const responsibilities = toListItems(
+              exp[`responsibilities_${lang}`] ?? exp.responsibilities_en
+            );
+            const achievements = toListItems(
+              exp[`achievements_${lang}`] ?? exp.achievements_en
+            );
             const startLabel = formatYearMonth(exp.start_date);
             const endLabel = exp.is_current
               ? t.sections.experience.present
