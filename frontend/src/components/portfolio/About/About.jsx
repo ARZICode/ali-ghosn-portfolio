@@ -10,19 +10,11 @@ export default function About({ profile, loading, error }) {
   const summary = profile ? pick(profile, 'summary', '') : '';
   const bodyText = bio || summary;
 
-  const lines = bodyText
-    .split(/\r?\n/)
-    .map((line) => line.trim())
-    .filter(Boolean);
-
-  const [leadParagraph, ...highlightItems] = lines;
-  const isFrench = t.hero?.eyebrow === 'Portfolio Chimie Analytique';
-
   return (
     <section className="section pf-about" id="about">
       <div className="container">
         <SectionTitle
-          title={t.sections?.about?.title || (isFrench ? 'À Propos' : 'About')}
+          title={t.sections?.about?.title || (t.hero?.eyebrow === 'Portfolio Chimie Analytique' ? 'À Propos' : 'About')}
           subtitle={t.sections?.about?.subtitle || ''}
         />
 
@@ -34,21 +26,7 @@ export default function About({ profile, loading, error }) {
 
         {!loading && !error && bodyText && (
           <div className="card pf-about-card">
-            {leadParagraph && <p className="pf-about-lead">{leadParagraph}</p>}
-
-            {highlightItems.length > 0 && (
-              <>
-                <div className="pf-about-label">
-                  {isFrench ? 'DOMAINES CLÉS' : 'CORE FOCUS AREAS'}
-                </div>
-                <ul className="pf-about-highlights">
-                  {highlightItems.map((item, idx) => (
-                    <li key={idx}>{item.replace(/^[-•*]\s*/, '')}</li>
-                  ))}
-                </ul>
-              </>
-            )}
-
+            <p className="pf-about-text">{bodyText}</p>
             {(profile?.email || profile?.phone || pick(profile, 'location', '')) && (
               <div className="pf-about-meta">
                 {pick(profile, 'location', '') && (
