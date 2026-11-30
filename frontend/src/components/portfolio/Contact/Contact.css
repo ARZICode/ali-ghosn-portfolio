@@ -1,0 +1,178 @@
+/* DARK BAND — CONTACT */
+.pf-contact {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  padding: 80px 0;
+}
+
+.pf-contact .section-title,
+.pf-contact .category-title,
+.pf-contact .form-label {
+  color: var(--palette-offwhite);
+}
+
+.pf-contact .section-subtitle {
+  color: rgba(241, 242, 240, 0.78);
+}
+
+.pf-contact .card {
+  background: var(--palette-navy-elevated);
+  border: 1px solid rgba(241, 242, 240, 0.14);
+  border-radius: var(--radius-md, 10px);
+  box-shadow: var(--shadow-md);
+}
+
+.pf-contact-info {
+  background: var(--palette-navy-elevated);
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-contact-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: rgba(241, 242, 240, 0.86);
+}
+
+.pf-contact-row strong {
+  color: var(--palette-offwhite);
+}
+
+.pf-contact-icon {
+  flex-shrink: 0;
+  color: var(--palette-slate-light);
+  margin-top: 2px;
+}
+
+.pf-contact-inline-link:hover {
+  color: var(--palette-white);
+  text-decoration: underline;
+}
+
+.pf-contact-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+  margin-bottom: 14px;
+}
+
+.pf-linkedin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--palette-offwhite);
+  border: 1px solid var(--palette-offwhite);
+  color: var(--palette-navy);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+}
+
+.pf-linkedin-btn:hover {
+  background: var(--palette-slate-tint);
+  border-color: var(--palette-slate-tint);
+}
+
+.pf-linkedin-btn .pf-contact-icon {
+  color: var(--palette-navy);
+  margin-top: 0;
+}
+
+.pf-email-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--palette-navy);
+  border: 1px solid rgba(241, 242, 240, 0.24);
+  color: var(--palette-offwhite);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.pf-email-action-btn:hover {
+  background: var(--palette-slate);
+  border-color: var(--palette-slate);
+}
+
+.pf-email-action-btn .pf-contact-icon {
+  color: var(--palette-offwhite);
+  margin-top: 0;
+}
+
+.pf-contact-link-row {
+  margin-top: 6px;
+}
+
+.pf-contact-orcid-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--palette-slate-light);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-xs, 6px);
+}
+
+.pf-contact-orcid-link:hover {
+  color: var(--palette-offwhite);
+  text-decoration: underline;
+}
+
+.pf-contact-orcid-link .pf-contact-icon {
+  margin-top: 0;
+}
+
+.pf-mailto-draft-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--palette-offwhite);
+  text-decoration: underline;
+  border-radius: var(--radius-xs, 6px);
+}
+
+.pf-mailto-draft-link .pf-contact-icon {
+  color: var(--palette-offwhite);
+  margin-top: 0;
+}
+
+.pf-contact .form-control {
+  background: var(--palette-navy);
+  border-color: rgba(241, 242, 240, 0.22);
+  border-radius: var(--radius-xs, 6px);
+  color: var(--palette-offwhite);
+}
+
+.pf-contact .form-control:focus {
+  border-color: var(--palette-slate);
+  box-shadow: 0 0 0 3px rgba(75, 100, 122, 0.35);
+}
+
+.pf-contact-submit {
+  margin-top: 14px;
+}
+
+.pf-contact .btn-primary {
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+  border-radius: var(--radius-xs, 6px);
+}
+
+.pf-contact .btn-primary:hover {
+  background: var(--palette-slate-tint);
+}
+
+.pf-contact .btn-primary .pf-contact-icon {
+  color: var(--palette-navy);
+  margin-top: 0;
+}

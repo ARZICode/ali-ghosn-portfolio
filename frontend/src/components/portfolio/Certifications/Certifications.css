@@ -1,0 +1,59 @@
+/* DARK BAND — CERTIFICATIONS */
+.pf-certifications {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  padding: 80px 0;
+  border-top: 1px solid rgba(241, 242, 240, 0.08);
+}
+
+.pf-certifications .section-title,
+.pf-certifications .item-title {
+  color: var(--palette-offwhite);
+}
+
+.pf-certifications .section-subtitle,
+.pf-certifications .item-meta {
+  color: rgba(241, 242, 240, 0.78);
+}
+
+.pf-certifications .item-org {
+  color: var(--palette-slate-light);
+}
+
+.pf-certifications .card {
+  background: var(--palette-navy-elevated);
+  border: 1px solid rgba(241, 242, 240, 0.14);
+  border-radius: var(--radius-md, 10px);
+  box-shadow: var(--shadow-md);
+}
+
+.pf-cert-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-cert-desc {
+  color: rgba(241, 242, 240, 0.84);
+  margin-bottom: 12px;
+}
+
+.pf-cert-id {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: rgba(241, 242, 240, 0.72);
+  margin-bottom: 14px;
+}
+
+.pf-certifications .btn-secondary {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  border-color: rgba(241, 242, 240, 0.24);
+  border-radius: var(--radius-xs, 6px);
+}
+
+.pf-certifications .btn-secondary:hover {
+  background: var(--palette-slate);
+  border-color: var(--palette-slate);
+}

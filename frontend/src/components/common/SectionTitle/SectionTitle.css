@@ -1,0 +1,20 @@
+.ui-section-title {
+  margin-bottom: 32px;
+}
+
+.ui-section-title--center {
+  text-align: center;
+}
+
+.ui-section-eyebrow {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-accent-soft);
+  color: var(--accent-hover);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}

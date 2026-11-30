@@ -1,0 +1,71 @@
+/* DARK BAND — ACHIEVEMENTS */
+.pf-achievements {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  padding: 80px 0;
+  border-top: 1px solid rgba(241, 242, 240, 0.08);
+}
+
+.pf-achievements .section-title,
+.pf-achievements .pf-ach-title {
+  color: var(--palette-offwhite);
+}
+
+.pf-achievements .section-subtitle {
+  color: rgba(241, 242, 240, 0.78);
+}
+
+.pf-achievements .card {
+  background: var(--palette-navy-elevated);
+  border: 1px solid rgba(241, 242, 240, 0.14);
+  border-radius: var(--radius-md, 10px);
+  box-shadow: var(--shadow-md);
+}
+
+.pf-ach-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-ach-marker {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--palette-slate);
+  color: var(--palette-offwhite);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pf-ach-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--palette-offwhite);
+}
+
+.pf-ach-context {
+  margin-top: 4px;
+  font-size: 0.86rem;
+  color: var(--palette-slate);
+}
+
+.pf-achievements .pf-ach-context {
+  color: rgba(241, 242, 240, 0.78);
+}
+
+.pf-ach-desc {
+  margin-top: 8px;
+  color: var(--palette-slate);
+  font-size: 0.92rem;
+}
+
+.pf-achievements .pf-ach-desc {
+  color: rgba(241, 242, 240, 0.84);
+}

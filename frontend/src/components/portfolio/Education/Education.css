@@ -1,0 +1,16 @@
+/* LIGHT BAND — EDUCATION */
+.pf-education {
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+  padding: 80px 0;
+}
+
+.pf-edu-card {
+  background: var(--palette-white);
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-edu-desc {
+  color: var(--palette-slate);
+  margin-top: 8px;
+}

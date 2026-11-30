@@ -1,0 +1,225 @@
+.admin-layout {
+  min-height: 100vh;
+  background: var(--palette-offwhite);
+}
+
+.admin-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg-surface);
+  border-bottom: 1px solid rgba(10, 35, 57, 0.1);
+  box-shadow: var(--shadow-xs);
+}
+
+.admin-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-pill {
+  padding: 3px 10px;
+  border-radius: var(--radius-xs);
+  background: var(--palette-slate-tint);
+  color: var(--palette-navy);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.admin-user-email {
+  font-size: 0.85rem;
+  color: var(--palette-slate);
+}
+
+.admin-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-shell {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 24px;
+  padding-top: 28px;
+  padding-bottom: 56px;
+  align-items: start;
+}
+
+.admin-sidebar {
+  background: var(--bg-surface);
+  border: 1px solid rgba(10, 35, 57, 0.1);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 84px;
+}
+
+.admin-mobile-bar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-mobile-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--palette-navy);
+}
+
+.admin-hamburger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(10, 35, 57, 0.16);
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.admin-hamburger-btn:hover {
+  background: var(--palette-slate-tint);
+  border-color: var(--palette-slate);
+}
+
+.admin-hamburger-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 16px;
+}
+
+.admin-hamburger-box span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.admin-hamburger-box.is-open span:nth-child(1) {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.admin-hamburger-box.is-open span:nth-child(2) {
+  opacity: 0;
+}
+
+.admin-hamburger-box.is-open span:nth-child(3) {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.admin-nav-drawer {
+  display: block;
+}
+
+.admin-nav-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-nav-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--radius-xs);
+  border: none;
+  background: transparent;
+  color: var(--palette-slate);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.admin-nav-btn:hover {
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+}
+
+.admin-nav-btn.is-active {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+}
+
+.admin-nav-count {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--palette-slate-tint);
+  color: var(--palette-navy);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.admin-nav-btn.is-active .admin-nav-count {
+  background: var(--palette-slate);
+  color: var(--palette-white);
+}
+
+.admin-main {
+  min-width: 0;
+}
+
+@media (max-width: 860px) {
+  .admin-shell {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 18px;
+  }
+
+  .admin-sidebar {
+    position: static;
+  }
+
+  .admin-mobile-bar {
+    display: flex;
+  }
+
+  .admin-nav-drawer {
+    display: none;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(10, 35, 57, 0.1);
+  }
+
+  .admin-nav-drawer.is-open {
+    display: block;
+  }
+
+  .admin-nav-list {
+    flex-direction: column;
+  }
+
+  .admin-nav-btn {
+    width: 100%;
+  }
+}

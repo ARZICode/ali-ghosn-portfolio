@@ -1,0 +1,20 @@
+/* LIGHT BAND — RESEARCH */
+.pf-research {
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+  padding: 80px 0;
+}
+
+.pf-research-card {
+  background: var(--palette-white);
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-research-abstract {
+  color: var(--palette-slate);
+  margin-bottom: 14px;
+}
+
+.pf-research-keywords {
+  margin-bottom: 16px;
+}

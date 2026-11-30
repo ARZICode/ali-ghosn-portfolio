@@ -1,0 +1,111 @@
+{
+  "brand": "Ali Ghosn",
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "achievements": "Achievements",
+    "education": "Education",
+    "skills": "Skills",
+    "research": "Research",
+    "certifications": "Certifications",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Analytical Chemistry Portfolio",
+    "downloadCv": "Download CV",
+    "contactMe": "Contact Me"
+  },
+  "sections": {
+    "about": {
+      "title": "About",
+      "subtitle": "Background, laboratory focus, and analytical chemistry expertise."
+    },
+    "experience": {
+      "title": "Experience",
+      "subtitle": "Laboratory, quality control, and analytical chemistry roles.",
+      "present": "Present",
+      "responsibilities": "Responsibilities",
+      "achievements": "Key Achievements"
+    },
+    "achievements": {
+      "title": "Achievements",
+      "subtitle": "Highlights, milestones, and laboratory accomplishments."
+    },
+    "education": {
+      "title": "Education",
+      "subtitle": "Academic training and degrees."
+    },
+    "skills": {
+      "title": "Technical & Analytical Skills",
+      "subtitle": "Instrumental methods, standards, and laboratory competencies."
+    },
+    "research": {
+      "title": "Research",
+      "subtitle": "Scientific investigations, methodologies, and findings.",
+      "keywords": "Keywords",
+      "viewDocument": "View Paper / Document"
+    },
+    "certifications": {
+      "title": "Certifications",
+      "subtitle": "Credentials, standards training, and workshops.",
+      "credentialId": "Credential ID",
+      "verifyLink": "View Credential"
+    },
+    "projects": {
+      "title": "Projects",
+      "subtitle": "Selected analytical and technical projects.",
+      "viewDetails": "Project Link"
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Reach out for research collaboration, laboratory roles, or inquiries.",
+      "name": "Your Name",
+      "email": "Your Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "requiredError": "Please fill in your name, email, and message.",
+      "successMsg": "Thank you. Your message has been sent.",
+      "errorMsg": "Could not send your message. Please try again.",
+      "directEmail": "Email",
+      "phone": "Phone",
+      "location": "Location"
+    }
+  },
+  "admin": {
+    "consoleTitle": "Admin Console",
+    "loginTitle": "Admin Sign In",
+    "loginSubtitle": "Sign in with your administrator credentials to manage portfolio content.",
+    "emailLabel": "Admin Email",
+    "passwordLabel": "Password",
+    "signIn": "Sign In",
+    "signingIn": "Signing in...",
+    "logout": "Logout",
+    "viewPortfolio": "View Portfolio",
+    "tabs": {
+      "dashboard": "Overview",
+      "profile": "Profile & Files",
+      "experiences": "Experience",
+      "education": "Education",
+      "skills": "Skills",
+      "certifications": "Certifications",
+      "research": "Research",
+      "projects": "Projects",
+      "messages": "Messages"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "loadError": "Unable to load content right now.",
+    "empty": "No entries available yet.",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDeleteTitle": "Confirm Deletion",
+    "confirmDeleteMessage": "Are you sure you want to delete this item? This action cannot be undone."
+  }
+}

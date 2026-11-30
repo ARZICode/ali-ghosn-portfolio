@@ -1,0 +1,44 @@
+.adm-stat-card {
+  width: 100%;
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1px solid rgba(13, 27, 42, 0.08);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.adm-stat-card.is-clickable {
+  cursor: pointer;
+  transition: border-color 0.18s ease, transform 0.15s ease;
+}
+
+.adm-stat-card.is-clickable:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.adm-stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.adm-stat-value {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.adm-stat-hint {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}

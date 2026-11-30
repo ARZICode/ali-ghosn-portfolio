@@ -1,0 +1,60 @@
+:root {
+  /* Core Palette */
+  --palette-navy: #0A2339;
+  --palette-navy-elevated: #102F4B;
+  --palette-slate: #4B647A;
+  --palette-slate-light: #B6C7D6;
+  --palette-slate-tint: #E2E8EE;
+  --palette-offwhite: #F1F2F0;
+  --palette-white: #FFFFFF;
+
+  /* Theme Tokens */
+  --bg-page: var(--palette-offwhite);
+  --bg-surface: var(--palette-white);
+  --bg-subtle: var(--palette-slate-tint);
+  --bg-sky: var(--palette-slate-tint);
+  --bg-dark: var(--palette-navy);
+  --bg-dark-alt: var(--palette-navy);
+  --bg-dark-card: var(--palette-navy-elevated);
+  --bg-light-alt: var(--palette-offwhite);
+  --bg-nav: rgba(241, 242, 240, 0.94);
+
+  --text-primary: var(--palette-navy);
+  --text-secondary: var(--palette-slate);
+  --text-muted: #5C7387;
+  --text-on-dark: var(--palette-offwhite);
+  --text-on-dark-muted: rgba(241, 242, 240, 0.82);
+
+  --accent: var(--palette-slate);
+  --accent-dark: var(--palette-navy);
+  --border-subtle: rgba(10, 35, 57, 0.14);
+  --border-dark: rgba(241, 242, 240, 0.16);
+
+  /* Typography & Layout Tokens */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --container-max: 1100px;
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(10, 35, 57, 0.06);
+  --shadow-sm: 0 4px 12px rgba(10, 35, 57, 0.06);
+  --shadow-md: 0 12px 28px rgba(10, 35, 57, 0.12);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}

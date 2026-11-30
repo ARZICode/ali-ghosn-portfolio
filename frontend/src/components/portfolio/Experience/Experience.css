@@ -1,0 +1,25 @@
+/* LIGHT BAND — EXPERIENCE */
+.pf-experience {
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+  padding: 80px 0;
+}
+
+.pf-exp-card {
+  border-left: 4px solid var(--palette-slate);
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-exp-group {
+  margin-top: 12px;
+}
+
+.pf-exp-subheading {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--palette-slate);
+  margin-bottom: 6px;
+}

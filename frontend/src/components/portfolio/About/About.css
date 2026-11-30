@@ -1,0 +1,48 @@
+/* DARK BAND — ABOUT */
+.pf-about {
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  padding: 80px 0;
+}
+
+.pf-about .section-title,
+.pf-about .category-title {
+  color: var(--palette-offwhite);
+}
+
+.pf-about .section-subtitle {
+  color: rgba(241, 242, 240, 0.78);
+}
+
+.pf-about .card {
+  background: var(--palette-navy-elevated);
+  border: 1px solid rgba(241, 242, 240, 0.14);
+  border-radius: var(--radius-md, 10px);
+  box-shadow: var(--shadow-md);
+}
+
+.pf-about-card {
+  max-width: 780px;
+  border-radius: var(--radius-md, 10px);
+}
+
+.pf-about-text {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: rgba(241, 242, 240, 0.86);
+  white-space: pre-line;
+}
+
+.pf-about-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.pf-about .badge {
+  background: var(--palette-navy);
+  border-color: rgba(241, 242, 240, 0.2);
+  border-radius: var(--radius-xs, 6px);
+  color: var(--palette-offwhite);
+}

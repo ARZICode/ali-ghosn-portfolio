@@ -1,0 +1,5 @@
+.home-page {
+  width: 100%;
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
+}

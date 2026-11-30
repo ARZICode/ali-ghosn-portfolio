@@ -1,0 +1,30 @@
+@media (max-width: 900px) {
+  .hero-grid,
+  .two-col-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-meta {
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 0.8rem;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}

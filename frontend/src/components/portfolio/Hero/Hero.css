@@ -1,0 +1,135 @@
+/* LIGHT BAND — HERO */
+.pf-hero {
+  padding: 76px 0 72px;
+  background-color: var(--palette-offwhite);
+  background-image: radial-gradient(rgba(75, 100, 122, 0.18) 1px, transparent 1px);
+  background-size: 16px 16px;
+  border-bottom: 1px solid rgba(10, 35, 57, 0.1);
+}
+
+.pf-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.pf-hero-headline {
+  font-size: 1rem;
+  color: var(--palette-slate);
+  margin-bottom: 8px;
+  max-width: 46ch;
+}
+
+.pf-hero-location {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--palette-slate);
+  margin-bottom: 24px;
+}
+
+.pf-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Circular Portrait with Scientific Frame & Accents */
+.pf-hero-media {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 340px;
+  height: 340px;
+  margin: 0 auto;
+}
+
+.pf-hero-media::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border-radius: 50%;
+  border: 1px dashed rgba(75, 100, 122, 0.55);
+  box-shadow:
+    0 0 0 10px rgba(75, 100, 122, 0.12),
+    0 0 0 11px rgba(75, 100, 122, 0.25);
+  pointer-events: none;
+}
+
+.pf-hero-media::after {
+  content: "AG · 47";
+  position: absolute;
+  bottom: 10px;
+  right: 14px;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs, 6px);
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  box-shadow: var(--shadow-xs);
+  pointer-events: none;
+}
+
+.pf-hero-avatar {
+  position: relative;
+  z-index: 1;
+  width: 268px;
+  height: 268px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--palette-white);
+  box-shadow:
+    0 0 0 1px rgba(75, 100, 122, 0.35),
+    var(--shadow-md);
+}
+
+.pf-hero-monogram {
+  position: relative;
+  z-index: 1;
+  width: 268px;
+  height: 268px;
+  border-radius: 50%;
+  background-color: var(--palette-slate-tint);
+  background-image:
+    radial-gradient(circle, rgba(10, 35, 57, 0.09) 1px, transparent 1px);
+  background-size: 14px 14px;
+  border: 5px solid var(--palette-white);
+  box-shadow:
+    0 0 0 1px rgba(75, 100, 122, 0.35),
+    var(--shadow-md);
+  color: var(--palette-navy);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 3.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .pf-hero {
+    padding: 56px 0 52px;
+  }
+
+  .pf-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .pf-hero-media {
+    width: 280px;
+    height: 280px;
+  }
+
+  .pf-hero-avatar,
+  .pf-hero-monogram {
+    width: 220px;
+    height: 220px;
+  }
+}

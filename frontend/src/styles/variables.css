@@ -1,0 +1,26 @@
+:root {
+  /* Core Palette */
+  --navy-deep: #0A2339;
+  --navy-elevated: #11324F;
+  --slate-blue: #4B647A;
+  --slate-soft: #DCE4EC;
+  --off-white: #F1F2F0;
+  --surface-white: #FFFFFF;
+
+  /* Semantic Mapping */
+  --bg-page: var(--off-white);
+  --bg-surface: var(--surface-white);
+  --bg-subtle: var(--slate-soft);
+  --bg-sky: var(--slate-soft);
+  --bg-dark: var(--navy-deep);
+  --bg-nav: rgba(241, 242, 240, 0.92);
+
+  --text-primary: var(--navy-deep);
+  --text-secondary: var(--slate-blue);
+  --text-muted: #5D7488;
+  --text-on-dark: var(--off-white);
+
+  --accent: var(--slate-blue);
+  --accent-strong: var(--navy-deep);
+  --border-subtle: rgba(10, 35, 57, 0.14);
+}

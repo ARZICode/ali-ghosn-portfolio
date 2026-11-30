@@ -1,0 +1,10 @@
+.main-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+}
+
+.main-layout-content {
+  flex: 1 0 auto;
+}

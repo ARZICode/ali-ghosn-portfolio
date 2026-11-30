@@ -1,0 +1,111 @@
+{
+  "brand": "Ali Ghosn",
+  "nav": {
+    "about": "À Propos",
+    "experience": "Expérience",
+    "achievements": "Réalisations",
+    "education": "Formation",
+    "skills": "Compétences",
+    "research": "Recherche",
+    "certifications": "Certifications",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Portfolio Chimie Analytique",
+    "downloadCv": "Télécharger le CV",
+    "contactMe": "Me Contacter"
+  },
+  "sections": {
+    "about": {
+      "title": "À Propos",
+      "subtitle": "Parcours, spécialisation en laboratoire et expertise en chimie analytique."
+    },
+    "experience": {
+      "title": "Expérience",
+      "subtitle": "Postes en laboratoire, contrôle qualité et chimie analytique.",
+      "present": "Présent",
+      "responsibilities": "Responsabilités",
+      "achievements": "Réalisations Clés"
+    },
+    "achievements": {
+      "title": "Réalisations",
+      "subtitle": "Points forts, étapes clés et réussites en laboratoire."
+    },
+    "education": {
+      "title": "Formation",
+      "subtitle": "Parcours académique et diplômes."
+    },
+    "skills": {
+      "title": "Compétences Analytiques & Techniques",
+      "subtitle": "Méthodes instrumentales, normes et savoir-faire de laboratoire."
+    },
+    "research": {
+      "title": "Recherche",
+      "subtitle": "Travaux scientifiques, méthodologies et résultats.",
+      "keywords": "Mots-clés",
+      "viewDocument": "Voir la Publication / Document"
+    },
+    "certifications": {
+      "title": "Certifications",
+      "subtitle": "Attestations, formations normatives et certificats.",
+      "credentialId": "Identifiant",
+      "verifyLink": "Voir le Certificat"
+    },
+    "projects": {
+      "title": "Projets",
+      "subtitle": "Sélection de projets analytiques et techniques.",
+      "viewDetails": "Lien du Projet"
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Contactez-moi pour une collaboration de recherche ou une opportunité.",
+      "name": "Votre Nom",
+      "email": "Votre Email",
+      "subject": "Sujet",
+      "message": "Message",
+      "send": "Envoyer le Message",
+      "sending": "Envoi...",
+      "requiredError": "Veuillez renseigner votre nom, votre email et votre message.",
+      "successMsg": "Merci. Votre message a bien été envoyé.",
+      "errorMsg": "Impossible d’envoyer le message. Veuillez réessayer.",
+      "directEmail": "Email",
+      "phone": "Téléphone",
+      "location": "Localisation"
+    }
+  },
+  "admin": {
+    "consoleTitle": "Espace Admin",
+    "loginTitle": "Connexion Admin",
+    "loginSubtitle": "Connectez-vous avec vos identifiants administrateur pour gérer le portfolio.",
+    "emailLabel": "Email Admin",
+    "passwordLabel": "Mot de passe",
+    "signIn": "Se Connecter",
+    "signingIn": "Connexion...",
+    "logout": "Déconnexion",
+    "viewPortfolio": "Voir le Portfolio",
+    "tabs": {
+      "dashboard": "Aperçu",
+      "profile": "Profil & Fichiers",
+      "experiences": "Expérience",
+      "education": "Formation",
+      "skills": "Compétences",
+      "certifications": "Certifications",
+      "research": "Recherche",
+      "projects": "Projets",
+      "messages": "Messages"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "loadError": "Impossible de charger les données pour le moment.",
+    "empty": "Aucune entrée disponible pour le moment.",
+    "save": "Enregistrer",
+    "saving": "Enregistrement...",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "confirmDeleteTitle": "Confirmer la Suppression",
+    "confirmDeleteMessage": "Voulez-vous vraiment supprimer cet élément ? Cette action est irréversible."
+  }
+}
