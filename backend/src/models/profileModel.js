@@ -26,6 +26,29 @@ const INITIAL_DEFAULTS = {
   summary_en: '',
   summary_fr: '',
   email: 'ghosnali65@gmail.com',
+  phone: '',
+  location_en: '',
+  location_fr: '',
+  linkedin_url: '',
+};
+
+const normalizeRow = (row) => {
+  if (!row) return null;
+  return {
+    ...row,
+    full_name: row.full_name ?? '',
+    title_en: row.title_en ?? '',
+    title_fr: row.title_fr ?? '',
+    summary_en: row.summary_en ?? '',
+    summary_fr: row.summary_fr ?? '',
+    email: row.email ?? '',
+    phone: row.phone ?? '',
+    location_en: row.location_en ?? '',
+    location_fr: row.location_fr ?? '',
+    linkedin_url: row.linkedin_url ?? '',
+    profile_image_url: row.profile_image_url ?? '',
+    cv_url: row.cv_url ?? '',
+  };
 };
 
 const getProfile = async () => {
@@ -35,7 +58,7 @@ const getProfile = async () => {
      ORDER BY id ASC
      LIMIT 1`
   );
-  return result.rows[0] || null;
+  return normalizeRow(result.rows[0] || null);
 };
 
 const updateProfile = async (updates = {}) => {
@@ -64,7 +87,7 @@ const updateProfile = async (updates = {}) => {
        RETURNING *`,
       values
     );
-    return insertResult.rows[0] || null;
+    return normalizeRow(insertResult.rows[0] || null);
   }
 
   const setClauses = entries.map(([key], idx) => `${key} = $${idx + 1}`);
@@ -80,7 +103,7 @@ const updateProfile = async (updates = {}) => {
     values
   );
 
-  return updateResult.rows[0] || null;
+  return normalizeRow(updateResult.rows[0] || null);
 };
 
 module.exports = {

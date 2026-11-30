@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import Header from '../../../components/admin/Header/Header';
 import AdminForm from '../../components/AdminForm/AdminForm';
 import ImageUploader from '../../components/ImageUploader/ImageUploader';
@@ -29,6 +30,33 @@ const PROFILE_FIELDS = [
   },
 ];
 
+const unwrapProfile = (raw) => {
+  if (!raw || typeof raw !== 'object') return {};
+  const data =
+    raw?.data?.data?.profile ||
+    raw?.data?.profile ||
+    raw?.profile ||
+    raw?.data ||
+    raw;
+
+  if (!data || typeof data !== 'object') return {};
+
+  return {
+    full_name: data.full_name ?? '',
+    email: data.email ?? data.public_email ?? '',
+    title_en: data.title_en ?? '',
+    title_fr: data.title_fr ?? '',
+    location_en: data.location_en ?? '',
+    location_fr: data.location_fr ?? '',
+    phone: data.phone ?? '',
+    linkedin_url: data.linkedin_url ?? '',
+    summary_en: data.summary_en ?? '',
+    summary_fr: data.summary_fr ?? '',
+    profile_image_url: data.profile_image_url ?? data.avatar_url ?? '',
+    cv_url: data.cv_url ?? '',
+  };
+};
+
 export default function ManageProfileTab({
   profile,
   token,
@@ -36,6 +64,34 @@ export default function ManageProfileTab({
   onSaveProfile,
   onUploadedFile,
 }) {
+  const [cachedProfile, setCachedProfile] = useState(() => unwrapProfile(profile));
+
+  useEffect(() => {
+    const incoming = unwrapProfile(profile);
+    const hasValues = Object.values(incoming).some((v) => v !== '');
+    if (hasValues) {
+      setCachedProfile((prev) => ({
+        ...prev,
+        ...incoming,
+      }));
+    }
+  }, [profile]);
+
+  const handleSave = async (payload) => {
+    const result = await onSaveProfile(payload);
+    const saved = unwrapProfile(result);
+
+    setCachedProfile((prev) => ({
+      ...prev,
+      ...payload,
+      ...Object.fromEntries(
+        Object.entries(saved).filter(([, v]) => v !== undefined && v !== null)
+      ),
+    }));
+
+    return result;
+  };
+
   return (
     <div>
       <Header
@@ -49,9 +105,12 @@ export default function ManageProfileTab({
           fieldName="avatar"
           accept="image/jpeg,image/png,image/webp"
           token={token}
-          currentUrl={profile?.profile_image_url || profile?.avatar_url || ''}
+          currentUrl={cachedProfile?.profile_image_url || ''}
           isImage={true}
-          onUploaded={(url) => onUploadedFile('profile_image_url', url, 'Avatar updated.')}
+          onUploaded={(url) => {
+            setCachedProfile((prev) => ({ ...prev, profile_image_url: url }));
+            onUploadedFile('profile_image_url', url, 'Avatar updated.');
+          }}
         />
         <ImageUploader
           label="Curriculum Vitae (PDF)"
@@ -59,17 +118,20 @@ export default function ManageProfileTab({
           fieldName="cv"
           accept="application/pdf"
           token={token}
-          currentUrl={profile?.cv_url || ''}
+          currentUrl={cachedProfile?.cv_url || ''}
           isImage={false}
-          onUploaded={(url) => onUploadedFile('cv_url', url, 'CV PDF updated.')}
+          onUploaded={(url) => {
+            setCachedProfile((prev) => ({ ...prev, cv_url: url }));
+            onUploadedFile('cv_url', url, 'CV PDF updated.');
+          }}
         />
       </div>
 
       <AdminForm
         title="Bilingual Profile Details"
         fields={PROFILE_FIELDS}
-        initialValues={profile || {}}
-        onSubmit={onSaveProfile}
+        initialValues={cachedProfile}
+        onSubmit={handleSave}
         submitLabel="Save Profile"
         submitting={saving}
       />

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import './AdminForm.css';
 
 const parseArrayField = (raw) => {
@@ -33,10 +33,30 @@ export default function AdminForm({
   const [values, setValues] = useState({});
   const [error, setError] = useState('');
 
+  const serializedFields = useMemo(
+    () =>
+      JSON.stringify(
+        fields.map((f) => ({
+          name: f.name,
+          type: f.type,
+          defaultValue: f.defaultValue,
+        }))
+      ),
+    [fields]
+  );
+
+  const serializedInitial = useMemo(
+    () => JSON.stringify(initialValues || {}),
+    [initialValues]
+  );
+
   useEffect(() => {
+    const parsedFields = JSON.parse(serializedFields);
+    const parsedInitial = JSON.parse(serializedInitial);
     const next = {};
-    for (const field of fields) {
-      const initVal = initialValues[field.name];
+
+    for (const field of parsedFields) {
+      const initVal = parsedInitial[field.name];
       if (field.type === 'checkbox') {
         next[field.name] = Boolean(initVal);
       } else if (field.type === 'array') {
@@ -47,9 +67,10 @@ export default function AdminForm({
         next[field.name] = field.defaultValue !== undefined ? String(field.defaultValue) : '';
       }
     }
+
     setValues(next);
     setError('');
-  }, [fields, initialValues]);
+  }, [serializedFields, serializedInitial]);
 
   const handleChange = (field, rawValue, checked) => {
     setValues((prev) => ({
