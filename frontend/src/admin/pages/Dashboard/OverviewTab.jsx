@@ -6,7 +6,6 @@ export default function OverviewTab({
   educationCount,
   skillsCount,
   categoriesCount,
-  researchCount,
   certificationsCount,
   projectsCount,
   unreadMessagesCount,
@@ -35,11 +34,6 @@ export default function OverviewTab({
           value={skillsCount}
           hint={`${categoriesCount} categories`}
           onClick={() => onSelectTab('skills')}
-        />
-        <StatCard
-          label="Research"
-          value={researchCount}
-          onClick={() => onSelectTab('research')}
         />
         <StatCard
           label="Certifications"

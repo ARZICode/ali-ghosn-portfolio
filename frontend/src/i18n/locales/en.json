@@ -3,10 +3,8 @@
   "nav": {
     "about": "About",
     "experience": "Experience",
-    "achievements": "Achievements",
     "education": "Education",
     "skills": "Skills",
-    "research": "Research",
     "certifications": "Certifications",
     "projects": "Projects",
     "contact": "Contact"
@@ -28,10 +26,6 @@
       "responsibilities": "Responsibilities",
       "achievements": "Key Achievements"
     },
-    "achievements": {
-      "title": "Achievements",
-      "subtitle": "Highlights, milestones, and laboratory accomplishments."
-    },
     "education": {
       "title": "Education",
       "subtitle": "Academic training and degrees."
@@ -39,12 +33,6 @@
     "skills": {
       "title": "Technical & Analytical Skills",
       "subtitle": "Instrumental methods, standards, and laboratory competencies."
-    },
-    "research": {
-      "title": "Research",
-      "subtitle": "Scientific investigations, methodologies, and findings.",
-      "keywords": "Keywords",
-      "viewDocument": "View Paper / Document"
     },
     "certifications": {
       "title": "Certifications",
@@ -91,7 +79,6 @@
       "education": "Education",
       "skills": "Skills",
       "certifications": "Certifications",
-      "research": "Research",
       "projects": "Projects",
       "messages": "Messages"
     }

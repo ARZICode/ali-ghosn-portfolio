@@ -32,12 +32,6 @@ import {
   updateCertification,
 } from '../../services/certificationService';
 import {
-  createResearch,
-  deleteResearch,
-  getAllResearch,
-  updateResearch,
-} from '../../services/researchService';
-import {
   createProject,
   deleteProject,
   getAllProjects,
@@ -63,7 +57,6 @@ import ManageSkillsTab, {
 import ManageCertificationsTab, {
   CERTIFICATION_FIELDS,
 } from '../../admin/pages/ManageCertifications/ManageCertificationsTab';
-import ManageResearchTab, { RESEARCH_FIELDS } from '../../admin/pages/ManageResearch/ManageResearchTab';
 import ManageProjectsTab, { PROJECT_FIELDS } from '../../admin/pages/ManageProjects/ManageProjectsTab';
 import ManageMessagesTab from '../../admin/pages/ManageMessages/ManageMessagesTab';
 import './AdminDashboardPage.css';
@@ -84,7 +77,6 @@ export default function AdminDashboardPage() {
   const [education, setEducation] = useState([]);
   const [categories, setCategories] = useState([]);
   const [certifications, setCertifications] = useState([]);
-  const [research, setResearch] = useState([]);
   const [projects, setProjects] = useState([]);
   const [messages, setMessages] = useState([]);
 
@@ -112,7 +104,6 @@ export default function AdminDashboardPage() {
         eduRes,
         skillsRes,
         certRes,
-        researchRes,
         projRes,
         msgRes,
       ] = await Promise.all([
@@ -121,17 +112,15 @@ export default function AdminDashboardPage() {
         getAllEducation({ includeUnpublished: true }),
         getGroupedSkills({ includeUnpublished: true }),
         getAllCertifications({ includeUnpublished: true }),
-        getAllResearch({ includeUnpublished: true }),
         getAllProjects({ includeUnpublished: true }),
         getAllMessages(token),
       ]);
 
-      setProfile(profRes?.data?.profile || null);
+      setProfile(profRes?.data?.profile || profRes?.profile || null);
       setExperiences(expRes?.data?.experiences || []);
       setEducation(eduRes?.data?.education || []);
       setCategories(skillsRes?.data?.categories || []);
       setCertifications(certRes?.data?.certifications || []);
-      setResearch(researchRes?.data?.research || []);
       setProjects(projRes?.data?.projects || []);
       setMessages(msgRes?.data?.messages || []);
     } catch (err) {
@@ -173,7 +162,6 @@ export default function AdminDashboardPage() {
     { key: 'education', label: t.admin.tabs.education, badgeCount: education.length },
     { key: 'skills', label: t.admin.tabs.skills, badgeCount: flatSkills.length },
     { key: 'certifications', label: t.admin.tabs.certifications, badgeCount: certifications.length },
-    { key: 'research', label: t.admin.tabs.research, badgeCount: research.length },
     { key: 'projects', label: t.admin.tabs.projects, badgeCount: projects.length },
     { key: 'messages', label: t.admin.tabs.messages, badgeCount: unreadCount },
   ];
@@ -193,8 +181,16 @@ export default function AdminDashboardPage() {
     setBanner(null);
     try {
       const res = await updateProfile(payload, token);
-      setProfile(res?.data?.profile || payload);
+      const savedProfile =
+        res?.data?.data?.profile || res?.data?.profile || res?.profile || null;
+
+      setProfile((prev) => ({
+        ...(prev || {}),
+        ...payload,
+        ...(savedProfile && typeof savedProfile === 'object' ? savedProfile : {}),
+      }));
       setBanner({ type: 'success', text: 'Profile updated successfully.' });
+      return res;
     } finally {
       setSaving(false);
     }
@@ -227,9 +223,6 @@ export default function AdminDashboardPage() {
       } else if (entity === 'certification') {
         if (record?.id) await updateCertification(record.id, payload, token);
         else await createCertification(payload, token);
-      } else if (entity === 'research') {
-        if (record?.id) await updateResearch(record.id, payload, token);
-        else await createResearch(payload, token);
       } else if (entity === 'project') {
         if (record?.id) await updateProject(record.id, payload, token);
         else await createProject(payload, token);
@@ -260,7 +253,6 @@ export default function AdminDashboardPage() {
       else if (entity === 'skillCategory') await deleteSkillCategory(record.id, token);
       else if (entity === 'skillItem') await deleteSkill(record.id, token);
       else if (entity === 'certification') await deleteCertification(record.id, token);
-      else if (entity === 'research') await deleteResearch(record.id, token);
       else if (entity === 'project') await deleteProject(record.id, token);
       else if (entity === 'message') await deleteMessage(record.id, token);
 
@@ -331,13 +323,6 @@ export default function AdminDashboardPage() {
           : { is_published: true, sort_order: 0 },
       };
     }
-    if (entity === 'research') {
-      return {
-        title: record ? 'Edit Research' : 'Add Research',
-        fields: RESEARCH_FIELDS,
-        initialValues: record || { is_published: true, sort_order: 0 },
-      };
-    }
     if (entity === 'project') {
       return {
         title: record ? 'Edit Project' : 'Add Project',
@@ -378,7 +363,6 @@ export default function AdminDashboardPage() {
           educationCount={education.length}
           skillsCount={flatSkills.length}
           categoriesCount={categories.length}
-          researchCount={research.length}
           certificationsCount={certifications.length}
           projectsCount={projects.length}
           unreadMessagesCount={unreadCount}
@@ -442,17 +426,6 @@ export default function AdminDashboardPage() {
           onAdd={() => openModal('certification')}
           onEdit={(row) => openModal('certification', row)}
           onDelete={(row) => requestDelete('certification', row)}
-        />
-      )}
-
-      {activeTab === 'research' && (
-        <ManageResearchTab
-          research={research}
-          loading={loading}
-          t={t}
-          onAdd={() => openModal('research')}
-          onEdit={(row) => openModal('research', row)}
-          onDelete={(row) => requestDelete('research', row)}
         />
       )}
 

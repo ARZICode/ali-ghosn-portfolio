@@ -1,16 +1,41 @@
-/* LIGHT BAND — EDUCATION */
+/* DARK BAND — EDUCATION */
 .pf-education {
-  background: var(--palette-offwhite);
-  color: var(--palette-navy);
+  background: var(--palette-navy);
+  color: var(--palette-offwhite);
   padding: 80px 0;
+  border-bottom: 1px solid rgba(241, 242, 240, 0.1);
+}
+
+.pf-education .section-title {
+  color: var(--palette-offwhite);
+}
+
+.pf-education .section-subtitle {
+  color: rgba(241, 242, 240, 0.78);
 }
 
 .pf-edu-card {
-  background: var(--palette-white);
+  background: var(--palette-navy-elevated);
+  border: 1px solid rgba(241, 242, 240, 0.14);
   border-radius: var(--radius-md, 10px);
+  box-shadow: var(--shadow-md);
+  color: var(--palette-offwhite);
+}
+
+.pf-edu-card h3,
+.pf-edu-card h4,
+.pf-edu-title,
+.pf-edu-degree {
+  color: var(--palette-offwhite);
+}
+
+.pf-edu-institution,
+.pf-edu-period,
+.pf-edu-date {
+  color: rgba(241, 242, 240, 0.82);
 }
 
 .pf-edu-desc {
-  color: var(--palette-slate);
+  color: rgba(241, 242, 240, 0.78);
   margin-top: 8px;
 }

@@ -1,5 +1,7 @@
 const API_BASE_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+  import.meta.env.VITE_API_BASE_URL ||
+  import.meta.env.VITE_API_URL ||
+  'http://localhost:5000/api';
 
 const buildHeaders = (options = {}, isMultipart = false) => {
   const headers = { ...(options.headers || {}) };
@@ -81,7 +83,6 @@ export const portfolioApi = {
   getExperiences: (params = '') => apiGet(`/experiences${params}`),
   getEducation: (params = '') => apiGet(`/education${params}`),
   getSkills: (params = '') => apiGet(`/skills${params}`),
-  getResearch: (params = '') => apiGet(`/research${params}`),
   getCertifications: (params = '') => apiGet(`/certifications${params}`),
   getProjects: (params = '') => apiGet(`/projects${params}`),
   sendMessage: (data) => apiPost('/messages', data),

@@ -1,22 +1,22 @@
-/* DARK BAND — SKILLS */
+/* LIGHT BAND — SKILLS */
 .pf-skills {
-  background: var(--palette-navy);
-  color: var(--palette-offwhite);
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
   padding: 80px 0;
 }
 
 .pf-skills .section-title,
 .pf-skills .category-title {
-  color: var(--palette-offwhite);
+  color: var(--palette-navy);
 }
 
 .pf-skills .section-subtitle {
-  color: rgba(241, 242, 240, 0.78);
+  color: var(--palette-slate);
 }
 
 .pf-skills .card {
-  background: var(--palette-navy-elevated);
-  border: 1px solid rgba(241, 242, 240, 0.14);
+  background: var(--palette-white);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: var(--radius-md, 10px);
   box-shadow: var(--shadow-md);
 }
@@ -27,8 +27,8 @@
 }
 
 .pf-skill-badge {
-  border: 1px solid rgba(241, 242, 240, 0.2);
+  border: 1px solid rgba(15, 23, 42, 0.14);
   border-radius: var(--radius-xs, 6px);
-  background: var(--palette-navy);
-  color: var(--palette-offwhite);
+  background: var(--palette-offwhite);
+  color: var(--palette-navy);
 }

@@ -6,10 +6,8 @@ import MainLayout from '../../components/layout/MainLayout/MainLayout';
 import Hero from '../../components/portfolio/Hero/Hero';
 import About from '../../components/portfolio/About/About';
 import Experience from '../../components/portfolio/Experience/Experience';
-import Achievements from '../../components/portfolio/Achievements/Achievements';
 import Education from '../../components/portfolio/Education/Education';
 import Skills from '../../components/portfolio/Skills/Skills';
-import Research from '../../components/portfolio/Research/Research';
 import Certifications from '../../components/portfolio/Certifications/Certifications';
 import Projects from '../../components/portfolio/Projects/Projects';
 import Contact from '../../components/portfolio/Contact/Contact';
@@ -26,7 +24,6 @@ export default function HomePage() {
     experiences: [],
     education: [],
     categories: [],
-    research: [],
     certifications: [],
     projects: [],
   });
@@ -41,7 +38,6 @@ export default function HomePage() {
           expRes,
           eduRes,
           skillsRes,
-          researchRes,
           certRes,
           projRes,
         ] = await Promise.all([
@@ -49,7 +45,6 @@ export default function HomePage() {
           portfolioApi.getExperiences(),
           portfolioApi.getEducation(),
           portfolioApi.getSkills(),
-          portfolioApi.getResearch(),
           portfolioApi.getCertifications(),
           portfolioApi.getProjects(),
         ]);
@@ -63,7 +58,6 @@ export default function HomePage() {
           experiences: expRes?.data?.experiences || [],
           education: eduRes?.data?.education || [],
           categories: skillsRes?.data?.categories || [],
-          research: researchRes?.data?.research || [],
           certifications: certRes?.data?.certifications || [],
           projects: projRes?.data?.projects || [],
         });
@@ -104,11 +98,6 @@ export default function HomePage() {
           loading={state.loading}
           error={state.error}
         />
-        <Achievements
-          experiences={state.experiences}
-          loading={state.loading}
-          error={state.error}
-        />
         <Education
           items={state.education}
           loading={state.loading}
@@ -116,11 +105,6 @@ export default function HomePage() {
         />
         <Skills
           categories={state.categories}
-          loading={state.loading}
-          error={state.error}
-        />
-        <Research
-          items={state.research}
           loading={state.loading}
           error={state.error}
         />

@@ -32,9 +32,7 @@ export default function Navbar({ onOpenAdmin }) {
           <a href="#skills" className="nav-link" onClick={handleCloseMenu}>
             {t.nav.skills}
           </a>
-          <a href="#research" className="nav-link" onClick={handleCloseMenu}>
-            {t.nav.research}
-          </a>
+         
           <a href="#certifications" className="nav-link" onClick={handleCloseMenu}>
             {t.nav.certifications}
           </a>

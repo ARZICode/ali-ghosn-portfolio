@@ -3,10 +3,8 @@
   "nav": {
     "about": "À Propos",
     "experience": "Expérience",
-    "achievements": "Réalisations",
     "education": "Formation",
     "skills": "Compétences",
-    "research": "Recherche",
     "certifications": "Certifications",
     "projects": "Projets",
     "contact": "Contact"
@@ -28,10 +26,6 @@
       "responsibilities": "Responsabilités",
       "achievements": "Réalisations Clés"
     },
-    "achievements": {
-      "title": "Réalisations",
-      "subtitle": "Points forts, étapes clés et réussites en laboratoire."
-    },
     "education": {
       "title": "Formation",
       "subtitle": "Parcours académique et diplômes."
@@ -39,12 +33,6 @@
     "skills": {
       "title": "Compétences Analytiques & Techniques",
       "subtitle": "Méthodes instrumentales, normes et savoir-faire de laboratoire."
-    },
-    "research": {
-      "title": "Recherche",
-      "subtitle": "Travaux scientifiques, méthodologies et résultats.",
-      "keywords": "Mots-clés",
-      "viewDocument": "Voir la Publication / Document"
     },
     "certifications": {
       "title": "Certifications",
@@ -91,7 +79,6 @@
       "education": "Formation",
       "skills": "Compétences",
       "certifications": "Certifications",
-      "research": "Recherche",
       "projects": "Projets",
       "messages": "Messages"
     }

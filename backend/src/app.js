@@ -12,7 +12,6 @@ const experienceRoutes = require('./routes/experienceRoutes');
 const educationRoutes = require('./routes/educationRoutes');
 const skillRoutes = require('./routes/skillRoutes');
 const certificationRoutes = require('./routes/certificationRoutes');
-const researchRoutes = require('./routes/researchRoutes');
 const uploadRoutes = require('./routes/uploadRoutes');
 
 const { notFoundHandler, errorMiddleware } = require('./middleware/errorMiddleware');
@@ -102,7 +101,6 @@ app.use('/api/experiences', experienceRoutes);
 app.use('/api/education', educationRoutes);
 app.use('/api/skills', skillRoutes);
 app.use('/api/certifications', certificationRoutes);
-app.use('/api/research', researchRoutes);
 app.use('/api/uploads', uploadRoutes);
 
 app.use(notFoundHandler);

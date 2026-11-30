@@ -10,7 +10,6 @@ const DEFAULT_SECTIONS = [
   { key: 'education', label: 'Education' },
   { key: 'skills', label: 'Skills' },
   { key: 'certifications', label: 'Certifications' },
-  { key: 'research', label: 'Research' },
   { key: 'projects', label: 'Projects' },
   { key: 'messages', label: 'Messages' },
 ];
